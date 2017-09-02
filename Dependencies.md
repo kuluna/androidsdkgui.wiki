@@ -17,7 +17,7 @@ package.json memo
 ## dependencies
 - electron-settings  
   Save and load key-value store for electron
-- fs-extra
+- fs-extra  
   Copy and remove directory
   
 
